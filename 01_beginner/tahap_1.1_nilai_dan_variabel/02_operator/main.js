@@ -7,7 +7,7 @@ console.log("=== operator ===");
 // empat kelompok operator
 
 // 1. operator aritmatika, yaitu operator untuk melakukan operasi matematika
-console.log("=== operator aritmatika");
+console.log("=== operator aritmatika ===");
 
 // operator nya terdiri dari => +, -, *, /, %, dan ** (pangkat)
 
